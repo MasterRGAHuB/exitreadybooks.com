@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exit-Ready Books for Business Owners | Coming Soon</title>
+<meta name="description" content="Practical, no-fluff books and guides for owners building a business that's valuable, transferable, and ready to exit on their terms.">
+<meta name="author" content="Ryan Ray">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0B0B0C">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://exitreadybooks.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Exit Ready Books">
+<meta property="og:url" content="https://exitreadybooks.com/">
+<meta property="og:title" content="Exit-Ready Books for Business Owners">
+<meta property="og:description" content="Practical, no-fluff books and guides for owners building a business that's valuable, transferable, and ready to exit on their terms.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Exit-Ready Books for Business Owners">
+<meta name="twitter:description" content="Practical, no-fluff books and guides for owners building a business that's valuable, transferable, and ready to exit on their terms.">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B0B0C'/%3E%3Cpath d='M9 6h14v4H13v4h8v4h-8v4h10v4H9z' fill='%23CC0000'/%3E%3C/svg%3E">
+
+<style>
+  :root {
+    --black: #0B0B0C;
+    --slate: #2D2E30;
+    --white: #FFFFFF;
+    --silver: #A7A9AC;
+    --red: #CC0000;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { background: var(--black); -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    background: var(--black);
+    color: var(--white);
+    font: 400 1rem/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-left: clamp(1.5rem, 5vw, 3rem);
+    padding-right: clamp(1.5rem, 5vw, 3rem);
+  }
+
+  header .wrap { padding-top: 1.75rem; padding-bottom: 1.75rem; }
+  .brand { margin: 0; font: 600 1.125rem/1.2 var(--serif); }
+
+  main { flex: 1; display: flex; align-items: center; }
+
+  .hero {
+    display: grid;
+    gap: 3.5rem;
+    align-items: center;
+    padding-top: 2.5rem;
+    padding-bottom: 4rem;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: .625rem;
+    margin: 0 0 1.5rem;
+    padding: .375rem .875rem;
+    border: 1px solid var(--slate);
+    border-radius: 4px;
+    font-size: .875rem;
+    font-weight: 600;
+  }
+  .badge::before { content: ""; width: 8px; height: 8px; background: var(--red); }
+
+  h1 {
+    margin: 0 0 1.5rem;
+    max-width: 13em;
+    font: 600 clamp(2.5rem, 5.6vw, 4.25rem)/1.08 var(--serif);
+    letter-spacing: -.015em;
+    text-wrap: balance;
+  }
+
+  .sub {
+    margin: 0 0 2.25rem;
+    max-width: 34em;
+    color: var(--silver);
+    font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+    text-wrap: pretty;
+  }
+
+  .cta {
+    display: inline-block;
+    padding: 1rem 1.75rem;
+    border-radius: 4px;
+    background: var(--red);
+    color: var(--white);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    text-wrap: balance;
+    transition: box-shadow .15s ease;
+  }
+  .cta:hover { box-shadow: 0 0 0 2px var(--black), 0 0 0 4px var(--white); }
+
+  .note { margin: 1.125rem 0 0; max-width: 30em; color: var(--silver); font-size: .9375rem; }
+
+  a:focus-visible { outline: 2px solid var(--white); outline-offset: 4px; }
+
+  .shelf { display: block; width: 100%; max-width: 420px; height: auto; }
+
+  footer { border-top: 1px solid var(--slate); color: var(--silver); font-size: .875rem; }
+  footer .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .5rem 2rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+  footer p { margin: 0; }
+  footer a { color: var(--silver); text-underline-offset: 4px; }
+  footer a:hover { color: var(--red); }
+
+  @media (min-width: 900px) {
+    .hero { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+    .shelf { justify-self: end; }
+  }
+  @media (max-width: 899px) {
+    .shelf { display: none; }
+  }
+  @media (max-width: 520px) {
+    .cta { display: block; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cta { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap"><p class="brand">Exit Ready Books</p></div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <p class="badge">Coming Soon</p>
+      <h1>Exit-Ready Books for Business Owners</h1>
+      <p class="sub">Practical, no-fluff books and guides for owners building a business that's valuable, transferable, and ready to exit on their terms.</p>
+      <a class="cta" href="https://ryanraysr.substack.com/" target="_blank" rel="noopener noreferrer">Don't Miss a New Book&nbsp;— Join the Newsletter</a>
+      <p class="note">Get notified when new books drop, plus practical exit-planning insights in the meantime.</p>
+    </div>
+
+    <!-- Decorative bookshelf -->
+    <svg class="shelf" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+      <g fill="#2D2E30">
+        <rect x="24" y="96" width="58" height="284"/>
+        <rect x="138" y="58" width="70" height="322"/>
+        <rect x="303" y="82" width="52" height="298" transform="rotate(-9 303 380)"/>
+      </g>
+      <g fill="#0B0B0C" stroke="#2D2E30" stroke-width="2">
+        <rect x="87" y="131" width="46" height="248"/>
+        <rect x="213" y="111" width="46" height="268"/>
+      </g>
+      <g stroke="#A7A9AC" stroke-width="2">
+        <path d="M36 124h34M36 132h34M36 352h34"/>
+        <path d="M152 88h42M152 96h42M152 344h42M152 352h42"/>
+        <path d="M98 158h24M98 352h24"/>
+        <path d="M224 138h24M224 352h24"/>
+        <path d="M313 110h32M313 352h32" transform="rotate(-9 303 380)"/>
+      </g>
+      <path d="M0 381h400" stroke="#A7A9AC" stroke-width="2"/>
+    </svg>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Exit Ready Books</p>
+    <p><a href="https://ryanraysr.substack.com/" target="_blank" rel="noopener noreferrer">Ryan Ray on Substack</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
